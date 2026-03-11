@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anfel Benbader — Finance & Data</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Jost:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-logo">AB</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
+      <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+      <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+      <li><a href="#contact" class="nav-cta" onclick="closeMenu()">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-text" aria-hidden="true">Finance</div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="pulse-dot"></span>
+        Open to opportunities &nbsp;·&nbsp; Old Bridge, NJ
+      </div>
+      <h1>
+        <span class="h1-line1">Anfel</span>
+        <span class="h1-line2"><em>Benbader</em></span>
+      </h1>
+      <p class="hero-desc">Finance &amp; Management Information Systems student at Rutgers Business School — turning numbers into stories that move people to act.</p>
+      <div class="hero-pills">
+        <span>3.90 GPA</span>
+        <span>4 Languages</span>
+        <span>Exp. May 2029</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-fill">Let's connect</a>
+        <a href="#projects" class="btn-outline">View my work</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-track"><div class="scroll-thumb"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-tag">01 — About</div>
+    <div class="about-layout">
+      <div class="about-left">
+        <h2>A finance mind with a <em>data edge.</em></h2>
+        <p>I'm a freshman at Rutgers Business School pursuing a B.S. in Finance with a minor in Management Information Systems — expected May 2029. I'm drawn to the intersection of financial strategy and technology, and I bring that curiosity to everything I do.</p>
+        <p>Outside the classroom, I'm active in the Douglass Residential College community and the Future Business Leaders of America. I thrive where precision and collaboration meet.</p>
+        <div class="edu-badge">
+          <span class="edu-icon">🎓</span>
+          <div>
+            <strong>Rutgers Business School</strong>
+            <span>B.S. Finance · Minor in Management Information Systems · Sep 2025 – May 2029</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-right">
+        <div class="stats-stack">
+          <div class="stat-item">
+            <div class="stat-number">3.90</div>
+            <div class="stat-label">Cumulative GPA</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-number">4</div>
+            <div class="stat-label">Languages spoken</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-number">3+</div>
+            <div class="stat-label">Roles held</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-number">2029</div>
+            <div class="stat-label">Expected graduation</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-tag">02 — Experience</div>
+    <h2 class="section-heading">Where I've worked</h2>
+    <div class="exp-list">
+
+      <div class="exp-item" data-reveal>
+        <div class="exp-left">
+          <div class="exp-date">Jan 2025 — Present</div>
+          <div class="exp-dot"></div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-meta">
+            <h3>Business Operations Assistant</h3>
+            <span class="exp-company">StarRide Group</span>
+          </div>
+          <ul>
+            <li>Enter and maintain operational and financial data accurately</li>
+            <li>Prepare reports, summaries, and assist with invoice processing and billing tasks</li>
+            <li>Provide administrative support: filing, scheduling, and document preparation</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item" data-reveal>
+        <div class="exp-left">
+          <div class="exp-date">Sep – Dec 2025</div>
+          <div class="exp-dot"></div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-meta">
+            <h3>Administrative Assistant</h3>
+            <span class="exp-company">Rutgers, Douglass Residential College</span>
+          </div>
+          <ul>
+            <li>Supported planning and execution of campus events, workshops, and programs</li>
+            <li>Created and distributed promotional materials to boost student engagement</li>
+            <li>Used Microsoft Office and Google Workspace for all administrative tasks</li>
+            <li>Fostered inclusive, welcoming environment in collaboration with staff and peers</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item" data-reveal>
+        <div class="exp-left">
+          <div class="exp-date">Jan – Jun 2025</div>
+          <div class="exp-dot"></div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-meta">
+            <h3>Hostess</h3>
+            <span class="exp-company">EVOO Mediterranean Cuisine &amp; Café</span>
+          </div>
+          <ul>
+            <li>Delivered friendly, efficient front-of-house service</li>
+            <li>Processed orders and payments using POS systems accurately</li>
+            <li>Handled customer inquiries and resolved issues promptly</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-tag">03 — Projects</div>
+    <h2 class="section-heading">Selected work</h2>
+    <div class="projects-grid">
+
+      <div class="project-card" data-reveal>
+        <div class="project-num">01</div>
+        <div class="project-label">Data &amp; Finance</div>
+        <h3>Data Management &amp; Analysis</h3>
+        <p>Built spreadsheets to track reservations and confirmation details for accurate reporting. Reconciled accounts and verified transaction records in QuickBooks. Generated Excel charts and summaries to improve efficiency across international operations.</p>
+        <div class="project-tools">
+          <span>Excel</span>
+          <span>QuickBooks</span>
+          <span>Data Reporting</span>
+        </div>
+      </div>
+
+      <div class="project-card card-accent" data-reveal>
+        <div class="project-num">02</div>
+        <div class="project-label">Strategy · Group Project</div>
+        <h3>End-to-End Business Strategy</h3>
+        <p>Developed a complete business strategy — value proposition, CSR, competitive advantage, and a global expansion roadmap. Conducted country-level market analysis, designed HR role profiles and engagement plans, and built an operations SIPOC. Delivered data-backed entry strategy recommendations using DataViz.</p>
+        <div class="project-tools">
+          <span>DataViz</span>
+          <span>Market Analysis</span>
+          <span>SIPOC</span>
+          <span>HR Design</span>
+          <span>CSR</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-tag">04 — Skills</div>
+    <h2 class="section-heading">What I bring</h2>
+    <div class="skills-layout">
+
+      <div class="skill-col" data-reveal>
+        <h4>Technical</h4>
+        <div class="skill-bars">
+          <div class="skill-row"><span>Excel</span><div class="bar"><div style="width:85%"></div></div></div>
+          <div class="skill-row"><span>Data Analysis</span><div class="bar"><div style="width:80%"></div></div></div>
+          <div class="skill-row"><span>QuickBooks</span><div class="bar"><div style="width:75%"></div></div></div>
+          <div class="skill-row"><span>HTML / CSS</span><div class="bar"><div style="width:70%"></div></div></div>
+          <div class="skill-row"><span>JavaScript</span><div class="bar"><div style="width:30%"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-col" data-reveal>
+        <h4>Platforms &amp; Tools</h4>
+        <div class="tag-cloud">
+          <span>Google Workspace</span><span>Microsoft Office</span><span>VSCode</span>
+          <span>PowerPoint</span><span>MS Teams</span>
+        </div>
+        <h4>Soft Skills</h4>
+        <div class="tag-cloud">
+          <span>Leadership</span><span>Adaptability</span><span>Collaboration</span>
+          <span>Public Speaking</span><span>Communication</span>
+        </div>
+      </div>
+
+      <div class="skill-col" data-reveal>
+        <h4>Languages</h4>
+        <div class="lang-list">
+          <div class="lang-item">
+            <div class="lang-top"><span class="lang-name">English</span><span class="lang-lvl">Native</span></div>
+            <div class="lang-dots"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-top"><span class="lang-name">Arabic</span><span class="lang-lvl">Native</span></div>
+            <div class="lang-dots"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-top"><span class="lang-name">French</span><span class="lang-lvl">Fluent</span></div>
+            <div class="lang-dots"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-top"><span class="lang-name">Spanish</span><span class="lang-lvl">Conversational</span></div>
+            <div class="lang-dots"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-tag">05 — Contact</div>
+    <div class="contact-layout">
+      <div class="contact-left">
+        <h2>Let's build something <em>together.</em></h2>
+        <p>Whether it's an internship, collaboration, or just a conversation — I'd love to hear from you.</p>
+      </div>
+      <div class="contact-right">
+        <a href="mailto:anfelob10@gmail.com" class="contact-link">
+          <div class="cl-icon">✉</div>
+          <div class="cl-text">
+            <span class="cl-label">Email</span>
+            <span class="cl-value">anfelob10@gmail.com</span>
+          </div>
+          <span class="cl-arrow">→</span>
+        </a>
+        <a href="tel:7328294341" class="contact-link">
+          <div class="cl-icon">☎</div>
+          <div class="cl-text">
+            <span class="cl-label">Phone</span>
+            <span class="cl-value">(732) 829-4341</span>
+          </div>
+          <span class="cl-arrow">→</span>
+        </a>
+        <a href="https://www.linkedin.com/in/anfel-benbader-769a62378" target="_blank" class="contact-link">
+          <div class="cl-icon">in</div>
+          <div class="cl-text">
+            <span class="cl-label">LinkedIn</span>
+            <span class="cl-value">anfel-benbader-769a62378</span>
+          </div>
+          <span class="cl-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">AB</span>
+    <span>© 2025 Anfel Benbader · Rutgers Business School</span>
+    <span>Finance &amp; Management Information Systems</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
